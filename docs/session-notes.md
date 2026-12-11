@@ -11,3 +11,9 @@
 - Images: five rasters over 150 KB re-encoded to WebP (cwebp -q 82); JPEG originals moved to assets-src/. Published folder 6.7 MB → 6.4 MB (images 1.5 MB → 1.2 MB; the 4.7 MB hero video is untouched).
 - Verified: build runs clean, zero broken relative refs on all 11 built pages, title/description/canonical/og:image/twitter:card present on all seven real pages, og:image files exist, every ld+json parses, local http.server returns 200 for / and every new asset. Redirect stubs (/principles, /privacy, /terms, /support) are deliberately absent from the sitemap. Not committed — tree left dirty for review.
 - Next: Bennett's calls — (a) og:image is a .webp (LinkedIn/X render WebP unreliably; a JPEG OG card would need a decision, and the same applies to mwacoustic.com), (b) team-diane-meier is still 305 KB at 1424 px and would benefit from a resize, (c) MEASURE needs real GA4 / Search Console / Bing IDs before any of it reports.
+
+## 2026-12-11 (Codex)
+- Bennett directed the order Deep Learning, Composites, Magnetics, Additive, Heavy, Acoustics.
+- Applied the sequence to Divisions and the matching homepage cards.
+- Connected each division card to its standalone site; company copy was preserved.
+- Verified generated HTML and published the changes via the existing Pages branch.

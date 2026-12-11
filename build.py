@@ -5,14 +5,21 @@ ROOT = pathlib.Path(__file__).parent; SITE = ROOT/"site"
 LIVE = pathlib.Path("/Users/meierwerksinc./Desktop/MeierWerks/business/website/_incoming-2026-09-14/live-site-text")
 
 DIVISIONS = [  # name, slug, colour, one-line descriptor (Brand Architecture sheet, Aug 2026), current products
- ("MW Acoustics","acoustics","#0F492B","Audio products, systems and design tools.",["neo-one","sds"]),
- ("MW Heavy","heavy","#D38912","Engineering for demanding physical applications.",[]),
  ("MW Deep Learning","deeplearning","#80843E","AI-enabled products and intelligent systems.",["metagraph"]),
- ("MW Magnetics","magnetics","#9D3F2C","Magnetic technologies and applications.",[]),
  ("MW Composites","composites","#9D8974","Advanced composite materials and systems.",[]),
+ ("MW Magnetics","magnetics","#9D3F2C","Magnetic technologies and applications.",[]),
  ("MW Additive","additive","#145868","Additive design and manufacturing.",[]),
+ ("MW Heavy","heavy","#D38912","Engineering for demanding physical applications.",[]),
+ ("MW Acoustics","acoustics","#0F492B","Audio products, systems and design tools.",["neo-one","sds"]),
 ]
-DIVISION_SITES = {"acoustics":"https://mwacoustic.com"}
+DIVISION_SITES = {
+ "deeplearning":"https://meierwerks.github.io/mw-deep-learning/",
+ "composites":"https://meierwerks.github.io/mw-composites/",
+ "magnetics":"https://meierwerks.github.io/mw-magnetics/",
+ "additive":"https://meierwerks.github.io/mw-additive/",
+ "heavy":"https://meierwerks.github.io/mw-heavy/",
+ "acoustics":"https://mwacoustic.com",
+}
 PRODUCT_URLS = {"neo-one":"https://mwacoustic.com/products.html#neo-one","sds":"https://mwacoustic.com/software.html"}  # Bennett 2026-09-15: product names click through to the product on the division site  # Bennett 2026-09-14: a division with a live site is clickable through to it
 PRODUCTS = {  # Brand Architecture sheet + Brand Guide p.11
  "neo-one": dict(name="NEO • ONE", tag="Premier floor-standing speaker", mark="neo-one-mark.svg", pow=False,
