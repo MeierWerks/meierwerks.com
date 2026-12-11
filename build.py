@@ -5,7 +5,7 @@ ROOT = pathlib.Path(__file__).parent; SITE = ROOT/"site"
 LIVE = pathlib.Path("/Users/meierwerksinc./Desktop/MeierWerks/business/website/_incoming-2026-09-14/live-site-text")
 
 DIVISIONS = [  # name, slug, colour, one-line descriptor (Brand Architecture sheet, Aug 2026), current products
- ("MW Deep Learning","deeplearning","#80843E","AI-enabled products and intelligent systems.",["metagraph"]),
+ ("MW Deep-Learning","deeplearning","#80843E","AI-enabled products and intelligent systems.",["metagraph"]),
  ("MW Composites","composites","#9D8974","Advanced composite materials and systems.",[]),
  ("MW Magnetics","magnetics","#9D3F2C","Magnetic technologies and applications.",[]),
  ("MW Additive","additive","#145868","Additive design and manufacturing.",[]),
@@ -125,7 +125,7 @@ def partner_card(n,r,b,u):
     return f'<a class="partner" href="{u}" target="_blank" rel="noopener">{head}<div class="prole">{E(r)}</div><p>{E(b)}</p></a>'
 PARTNERS = [  # name, role, blurb, url
  ("NVIDIA Inception","Program member",
-  "NVIDIA’s global program for AI startups. Membership supports MW Deep Learning with NVIDIA technology, training and go-to-market resources.",
+  "NVIDIA’s global program for AI startups. Membership supports MW Deep-Learning with NVIDIA technology, training and go-to-market resources.",
   "https://www.nvidia.com/en-us/startups/"),
  ("FORGE","Startup community",
   "A nonprofit that connects hardware startups with manufacturers and supply-chain partners across New England. MeierWerks is part of the FORGE startup community.",
