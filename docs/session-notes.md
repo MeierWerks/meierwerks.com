@@ -17,3 +17,9 @@
 - Applied the sequence to Divisions and the matching homepage cards.
 - Connected each division card to its standalone site; company copy was preserved.
 - Verified generated HTML and published the changes via the existing Pages branch.
+
+2026-12-11 — Division domain cutover
+- Added direct branded division addresses in the generated navigation and a visit link for MW Deep-Learning.
+- Verified the division order and target addresses in generated HTML.
+- Prepared the GitHub Pages tree from the current production branch.
+- Publish links as branded HTTPS endpoints become available.

@@ -13,11 +13,11 @@ DIVISIONS = [  # name, slug, colour, one-line descriptor (Brand Architecture she
  ("MW Acoustics","acoustics","#0F492B","Audio products, systems and design tools.",["neo-one","sds"]),
 ]
 DIVISION_SITES = {
- "deeplearning":"https://meierwerks.github.io/mw-deep-learning/",
- "composites":"https://meierwerks.github.io/mw-composites/",
- "magnetics":"https://meierwerks.github.io/mw-magnetics/",
- "additive":"https://meierwerks.github.io/mw-additive/",
- "heavy":"https://meierwerks.github.io/mw-heavy/",
+ "deeplearning":"https://www.mwdeeplearning.com/",
+ "composites":"https://www.mwcomposites.com/",
+ "magnetics":"https://www.mwmagnetics.com/",
+ "additive":"https://www.mwadditive.com/",
+ "heavy":"https://www.mw-heavy.com/",
  "acoustics":"https://mwacoustic.com",
 }
 PRODUCT_URLS = {"neo-one":"https://mwacoustic.com/products.html#neo-one","sds":"https://mwacoustic.com/software.html"}  # Bennett 2026-09-15: product names click through to the product on the division site  # Bennett 2026-09-14: a division with a live site is clickable through to it
@@ -285,11 +285,15 @@ divs = []
 for name,slug,c,desc,prods in DIVISIONS:
     head, paras = LIVE_DIV[slug]
     prod_html = f'<div class="products-grid">{"".join(product_card(k) for k in prods)}</div>' if prods else ""
+    site_link = (
+        f'<p class="more"><a href="{DIVISION_SITES[slug]}">Visit MW Deep-Learning</a></p>'
+        if slug == "deeplearning" else ""
+    )
     divs.append(f'''<div class="div-section" id="{slug}" data-slug="{slug}"><div>
 <div class="mark">{'<a href="'+DIVISION_SITES[slug]+'" target="_blank" rel="noopener" aria-label="'+E(name)+' website">' if slug in DIVISION_SITES else ''}<img class="tile big" src="assets/logos/tile-{slug}.svg" alt=""><canvas class="tile big reel-tile" width="264" height="264" data-plain="assets/logos/tile-{slug}-plain.svg" aria-hidden="true"></canvas><img class="divname" src="assets/logos/division-{slug}-black.svg" alt="{E(name)}">{'</a>' if slug in DIVISION_SITES else ''}</div>
 </div>
 <div><p class="label">Division</p><h2>{E(name)}</h2><p class="head">{E(head)}</p>{"".join(f"<p>{E(x)}</p>" for x in paras)}
-{('<p class="label" style="margin-top:26px">Current products</p>' + prod_html) if prods else ""}</div></div>''')
+{('<p class="label" style="margin-top:26px">Current products</p>' + prod_html) if prods else ""}{site_link}</div></div>''')
 divisions = f'''<section class="tight"><div class="wrap"><p class="eyebrow">Brand architecture</p><h1 style="font-size:clamp(40px,5.5vw,76px)">The operating structure</h1><hr class="rule"><p class="lead" style="margin-top:18px">{E(ARCH_RULE)}</p></div></section>
 <div class="wrap divs-list">{"".join(divs)}</div>
 <script>
